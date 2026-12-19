@@ -1932,7 +1932,7 @@ body.menu-open {
   transition: all 0.3s ease;
 }
 .cta__btn:hover {
-  background-color: rgb(4.3730272597%, 38.8713534194%, 95.2348158776%);
+  background-color: rgb(11.1512195122, 99.1219512195, 242.8487804878);
   transform: translateY(-2px);
   box-shadow: 0 8px 15px rgba(59, 130, 246, 0.4);
 }
@@ -6840,6 +6840,16 @@ textarea.form-control {
   gap: 14px;
 }
 
+.company-team-card--link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+.company-team-card--link:focus-visible {
+  outline: 2px solid #63d996;
+  outline-offset: 4px;
+}
 .company-team-card {
   position: relative;
   height: 365px;
@@ -8447,5 +8457,3 @@ body.home-page .digital-products::before, body.home-page .digital-products::afte
     padding-inline: 12px;
   }
 }
-
-/*# sourceMappingURL=main.css.map */
