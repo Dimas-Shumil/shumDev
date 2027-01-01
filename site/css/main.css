@@ -8457,3 +8457,20 @@ body.home-page .digital-products::before, body.home-page .digital-products::afte
     padding-inline: 12px;
   }
 }
+.preview-card--brand .preview-card__image {
+  background: #fff;
+}
+
+.preview-card--brand .preview-card__image::after,
+.preview-card--shop .preview-card__image::after {
+  display: none;
+}
+
+.preview-card--brand .preview-card__image img,
+.preview-card--shop .preview-card__image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
